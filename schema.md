@@ -1,0 +1,42 @@
+## 创建新的Schema，一次性创建完整的Schema
+示例：
+~~~javascript
+
+function addSchema() {
+  var schema = {
+    cnName: '糖尿病',
+    enName: 'diabete'
+  };
+  var columns = [];
+  var first = {
+    enName: 'bloodPressure',
+    cnName: '血压',
+    dataType: 'LONG'
+  };
+  var second = {
+    enName: 'sugarLevel',
+    cnName: '血糖浓度',
+    dataType: 'LONG'
+  };
+  var third = {
+    enName: 'type',
+    cnName: '类型',
+    dataType: 'STRING'
+  };
+  columns.push(first);
+  columns.push(second);
+  columns.push(third);
+  var request = {
+    schema: schema,
+    columns: columns
+  };
+  $.ajax({
+    url: 'api/schema/add',
+    data: JSON.stringify(request),
+    contentType: "application/json;charset=utf-8",
+    method: 'post',
+    dataType: 'json'
+});
+}
+
+~~~
