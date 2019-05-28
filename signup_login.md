@@ -22,16 +22,16 @@ $.ajax({
 
 ~~~javascript
 
-var json = {
+var data = {
     username: 'hugohyp',
     password: 'hyp19841105'
 };
 $.ajax({
-    url: 'api/login',
-    data: JSON.stringify(json),
-    contentType: "application/json;charset=utf-8",
+    url: '/api/login',
+    type: 'ajax',
     method: 'post',
-    dataType: 'json'
+    dataType: 'json',
+    data: data
 });
 
 ~~~
