@@ -31,7 +31,7 @@ function addSchema() {
     columns: columns
   };
   $.ajax({
-    url: 'api/schema/add',
+    url: 'api/schema/addCompleteSchema',
     data: JSON.stringify(request),
     contentType: "application/json;charset=utf-8",
     method: 'post',
