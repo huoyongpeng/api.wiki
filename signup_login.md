@@ -12,8 +12,7 @@ $.ajax({
     type: 'ajax',
     method: 'post',
     data: JSON.stringify(json),
-    contentType: "application/json;charset=utf-8",
-    data: data
+    contentType: "application/json;charset=utf-8"
 });
 
 ~~~
