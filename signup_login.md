@@ -1,7 +1,7 @@
 ## 注册新用户
 ~~~javascript
 
-var data = {
+var json = {
     userName: 'testuser',
     password: 'testpassword',
     email: 'testuser@gmail.com',
@@ -11,7 +11,8 @@ $.ajax({
     url: '/api/signUp',
     type: 'ajax',
     method: 'post',
-    dataType: 'json',
+    data: JSON.stringify(json),
+    contentType: "application/json;charset=utf-8",
     data: data
 });
 
@@ -21,16 +22,16 @@ $.ajax({
 
 ~~~javascript
 
-var data = {
-    userName: 'testuser',
-    password: 'testpassword'
+var json = {
+    username: 'hugohyp',
+    password: 'hyp19841105'
 };
 $.ajax({
-    url: '/api/login',
-    type: 'ajax',
+    url: 'api/login',
+    data: JSON.stringify(json),
+    contentType: "application/json;charset=utf-8",
     method: 'post',
-    dataType: 'json',
-    data: data
+    dataType: 'json'
 });
 
 ~~~
