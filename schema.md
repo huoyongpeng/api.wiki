@@ -1,3 +1,21 @@
+## 添加新的Schema
+~~~javascript
+var schema = {
+    cnName: '皮肤科',
+    enName: 'dermatology'
+};
+$.ajax({
+    url: 'api/schema/add',
+    data: JSON.stringify(schema),
+    contentType: "application/json;charset=utf-8",
+    method: 'post',
+    dataType: 'json'
+});
+~~~
+
+
+
+
 ## 创建新的Schema，一次性创建完整的Schema
 示例：
 ~~~javascript
