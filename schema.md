@@ -13,7 +13,23 @@ $.ajax({
 });
 ~~~
 
+## 给已有的schema添加新的列
+~~~javascript
+var column = {
+    enName: 'bloodPressure',
+    cnName: '血压',
+    dataType: 'LONG',
+    dataSchemaId: 2 // schema id
+};
+$.ajax({
+    url: 'api/schema/column/add',
+    data: JSON.stringify(column),
+    contentType: "application/json;charset=utf-8",
+    method: 'post',
+    dataType: 'json'
+});
 
+~~~
 
 
 ## 创建新的Schema，一次性创建完整的Schema
