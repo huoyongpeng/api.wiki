@@ -16,13 +16,13 @@ $.ajax({
 ## 给已有的schema添加新的列
 ~~~javascript
 var column = {
-    enName: 'bloodPressure',
-    cnName: '血压',
+    enName: 'sugarLevel',
+    cnName: '血糖浓度',
     dataType: 'LONG',
-    dataSchemaId: 2 // schema id
+	dataSchemaId: 2
 };
 $.ajax({
-    url: 'api/schema/column/add',
+    url: 'api/DataColumn/add',
     data: JSON.stringify(column),
     contentType: "application/json;charset=utf-8",
     method: 'post',
