@@ -34,3 +34,22 @@ $.ajax({
     dataType: 'json'
 });
 ~~~
+
+## 获取数据列表
+
+~~~javascript
+var request = {
+    dataSchemaId: 1,
+    startTime: '2018-01-01 00:00:00',
+    endTime: '2020-02-02 00:00:00',
+    page: 2,
+    rows: 5
+};
+$.ajax({
+    url: 'http://localhost/api/record/listByDataSchemaId',
+    data: request,
+    contentType: "application/json;charset=utf-8",
+    method: 'get',
+    dataType: 'json'
+});
+~~~
